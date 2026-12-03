@@ -57,11 +57,34 @@ Nhánh bàn giao chạy đạt 3 test. Bản lab tích hợp chạy trên máy t
 
 ### Phần việc phụ trách
 
-Phần 2. Dùng environment bàn giao để huấn luyện model và sinh đường đi trong `bai_nop/model.py`.
+Phần 2. Dùng environment bàn giao để huấn luyện model và sinh đường đi trong `bai_nop/model.py`, đo pass rate bằng `bai_nop/measure.py`.
 
-### Đóng góp cụ thể và bằng chứng
+### Đóng góp cụ thể
 
-Thành viên bổ sung sau khi hoàn tất phần việc.
+`train()` phát lại đường BFS tham chiếu trên 200 bản đồ seed 0–199 và đếm bước đi theo trạng thái (vị trí, lối ra), trong đó lối ra là các hướng còn đi được tại ô đó. Kết quả là 117 trạng thái. Hàm trả về số đếm cùng tập bản đồ huấn luyện để phần dataset loại bản đồ đã thấy. `rollout(board, counts, seed)` lấy mẫu từng bước bằng `Random(seed)` riêng, cộng làm mượt `ALPHA = 0.5` cho cả bốn hướng, và dừng khi tới đích, đủ 16 bước hoặc ngay sau bước đụng tường. Cùng bản đồ, số đếm và seed luôn cho cùng đường đi.
+
+Đo trên 200 bản đồ seed 1000–1199 (không trùng bản đồ huấn luyện), 8 lượt mỗi bản đồ, seed lượt `board_seed * 1000 + i`:
+
+| Cấu hình | Pass rate | Task có cả PASS lẫn FAIL |
+| --- | --: | --: |
+| `ALPHA = 0` | 0.69 | 47% |
+| `ALPHA = 0.5` (dùng) | 0.50 | 79% |
+| `ALPHA = 2` | 0.25 | 65% |
+| Không có số đếm | 0.00 | 0% |
+
+Giới hạn: 200 seed huấn luyện chỉ cho 197 bản đồ khác nhau vì `reset` sinh trùng. Đường tham chiếu BFS ưu tiên hướng theo thứ tự `U, D, L, R` nên số đếm nghiêng về "xuống trước". Rollout dừng tại đích nên không sinh lỗi `moves after delivery`.
+
+Có sử dụng trợ lý AI để soạn mã, đo và tài liệu.
+
+### Bằng chứng
+
+Commit `d0cf17a` trên nhánh [VuThanhToan_2A202603654](https://github.com/SonLNH19/K5-L3A-Track3-DAY19-TSN-SyntheticDatasetLab/tree/VuThanhToan_2A202603654), đã merge vào `main` qua PR #2. Từ thư mục gốc, chạy:
+
+```powershell
+python -B bai_nop/measure.py --alphas 0 0.5 2
+```
+
+Lệnh in lại đúng các số trong bảng trên ở mọi lần chạy.
 
 ## PhamVanNam-2A202603681
 
