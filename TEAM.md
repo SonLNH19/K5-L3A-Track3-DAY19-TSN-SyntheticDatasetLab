@@ -94,5 +94,7 @@ Phần 2. Tạo dataset, chấm và lọc bằng verifier, ghi lý do loại tro
 
 ### Đóng góp cụ thể và bằng chứng
 
-Thành viên bổ sung sau khi hoàn tất phần việc.
+`dataset.py` chọn 12 bản đồ đo chưa gặp trong huấn luyện, sinh 8 lượt mỗi bản đồ, chấm bằng verifier và loại các đường PASS trùng trên cùng bản đồ. Nhật ký lưu cả mẫu loại cùng lý do; audit đọc lại và kiểm tra kết quả chấm và phân hoạch. Lần chạy thực tế có 96 lượt, 49 PASS trước lọc, 36 mẫu giữ và 60 mẫu loại (47 FAIL, 13 PASS trùng). Xem `bai_nop/README.md` để biết cấu hình, giới hạn và lệnh chạy lại.
+
+Có sử dụng trợ lý AI để viết mã, kiểm thử và tài liệu.
 

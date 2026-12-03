@@ -1,0 +1,96 @@
+{"board_seed": 1000, "board": ["...#.", "...#.", "..#.#", ".#...", "...#."], "rollout_seed": 1000000, "path": "DDRULDDDRD", "pass": false, "reason": "blocked or outside at 10"}
+{"board_seed": 1000, "board": ["...#.", "...#.", "..#.#", ".#...", "...#."], "rollout_seed": 1000001, "path": "DDRR", "pass": false, "reason": "blocked or outside at 4"}
+{"board_seed": 1000, "board": ["...#.", "...#.", "..#.#", ".#...", "...#."], "rollout_seed": 1000002, "path": "DDDDRRR", "pass": false, "reason": "blocked or outside at 7"}
+{"board_seed": 1000, "board": ["...#.", "...#.", "..#.#", ".#...", "...#."], "rollout_seed": 1000003, "path": "DDDDRRD", "pass": false, "reason": "blocked or outside at 7"}
+{"board_seed": 1000, "board": ["...#.", "...#.", "..#.#", ".#...", "...#."], "rollout_seed": 1000004, "path": "DDDUDDRRURRD", "pass": true, "reason": "delivered"}
+{"board_seed": 1000, "board": ["...#.", "...#.", "..#.#", ".#...", "...#."], "rollout_seed": 1000005, "path": "DDDDRRR", "pass": false, "reason": "blocked or outside at 7"}
+{"board_seed": 1000, "board": ["...#.", "...#.", "..#.#", ".#...", "...#."], "rollout_seed": 1000006, "path": "DDDDRRLRLRUL", "pass": false, "reason": "blocked or outside at 12"}
+{"board_seed": 1000, "board": ["...#.", "...#.", "..#.#", ".#...", "...#."], "rollout_seed": 1000007, "path": "DDRLDDRD", "pass": false, "reason": "blocked or outside at 8"}
+{"board_seed": 1001, "board": ["..#..", "#....", "....#", ".....", ".#..."], "rollout_seed": 1001000, "path": "RDDRDDRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1001, "board": ["..#..", "#....", "....#", ".....", ".#..."], "rollout_seed": 1001001, "path": "RDDUDDRRDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1001, "board": ["..#..", "#....", "....#", ".....", ".#..."], "rollout_seed": 1001002, "path": "D", "pass": false, "reason": "blocked or outside at 1"}
+{"board_seed": 1001, "board": ["..#..", "#....", "....#", ".....", ".#..."], "rollout_seed": 1001003, "path": "RDL", "pass": false, "reason": "blocked or outside at 3"}
+{"board_seed": 1001, "board": ["..#..", "#....", "....#", ".....", ".#..."], "rollout_seed": 1001004, "path": "RDDRRDDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1001, "board": ["..#..", "#....", "....#", ".....", ".#..."], "rollout_seed": 1001005, "path": "RDDDRRDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1001, "board": ["..#..", "#....", "....#", ".....", ".#..."], "rollout_seed": 1001006, "path": "RDDDRRDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1001, "board": ["..#..", "#....", "....#", ".....", ".#..."], "rollout_seed": 1001007, "path": "RDDDRRDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1002, "board": ["...##", ".....", "##...", "..#..", "....."], "rollout_seed": 1002000, "path": "DRRDRDDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1002, "board": ["...##", ".....", "##...", "..#..", "....."], "rollout_seed": 1002001, "path": "DRRRDDDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1002, "board": ["...##", ".....", "##...", "..#..", "....."], "rollout_seed": 1002002, "path": "DRRDRUDDL", "pass": false, "reason": "blocked or outside at 9"}
+{"board_seed": 1002, "board": ["...##", ".....", "##...", "..#..", "....."], "rollout_seed": 1002003, "path": "DRRRDDDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1002, "board": ["...##", ".....", "##...", "..#..", "....."], "rollout_seed": 1002004, "path": "DRRUDDRDDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1002, "board": ["...##", ".....", "##...", "..#..", "....."], "rollout_seed": 1002005, "path": "DRRRDDDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1002, "board": ["...##", ".....", "##...", "..#..", "....."], "rollout_seed": 1002006, "path": "DD", "pass": false, "reason": "blocked or outside at 2"}
+{"board_seed": 1002, "board": ["...##", ".....", "##...", "..#..", "....."], "rollout_seed": 1002007, "path": "DRRDRDDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1003, "board": [".....", ".#...", "#....", ".##.#", "#.#.."], "rollout_seed": 1003000, "path": "DR", "pass": false, "reason": "blocked or outside at 2"}
+{"board_seed": 1003, "board": [".....", ".#...", "#....", ".##.#", "#.#.."], "rollout_seed": 1003001, "path": "DR", "pass": false, "reason": "blocked or outside at 2"}
+{"board_seed": 1003, "board": [".....", ".#...", "#....", ".##.#", "#.#.."], "rollout_seed": 1003002, "path": "DL", "pass": false, "reason": "blocked or outside at 2"}
+{"board_seed": 1003, "board": [".....", ".#...", "#....", ".##.#", "#.#.."], "rollout_seed": 1003003, "path": "DL", "pass": false, "reason": "blocked or outside at 2"}
+{"board_seed": 1003, "board": [".....", ".#...", "#....", ".##.#", "#.#.."], "rollout_seed": 1003004, "path": "DD", "pass": false, "reason": "blocked or outside at 2"}
+{"board_seed": 1003, "board": [".....", ".#...", "#....", ".##.#", "#.#.."], "rollout_seed": 1003005, "path": "DD", "pass": false, "reason": "blocked or outside at 2"}
+{"board_seed": 1003, "board": [".....", ".#...", "#....", ".##.#", "#.#.."], "rollout_seed": 1003006, "path": "RRLRU", "pass": false, "reason": "blocked or outside at 5"}
+{"board_seed": 1003, "board": [".....", ".#...", "#....", ".##.#", "#.#.."], "rollout_seed": 1003007, "path": "RRRLDDRDL", "pass": false, "reason": "blocked or outside at 9"}
+{"board_seed": 1004, "board": [".....", ".#..#", ".....", "...##", "#...."], "rollout_seed": 1004000, "path": "DR", "pass": false, "reason": "blocked or outside at 2"}
+{"board_seed": 1004, "board": [".....", ".#..#", ".....", "...##", "#...."], "rollout_seed": 1004001, "path": "DDRRDURRR", "pass": false, "reason": "blocked or outside at 9"}
+{"board_seed": 1004, "board": [".....", ".#..#", ".....", "...##", "#...."], "rollout_seed": 1004002, "path": "DDDL", "pass": false, "reason": "blocked or outside at 4"}
+{"board_seed": 1004, "board": [".....", ".#..#", ".....", "...##", "#...."], "rollout_seed": 1004003, "path": "DDDRRDRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1004, "board": [".....", ".#..#", ".....", "...##", "#...."], "rollout_seed": 1004004, "path": "DDL", "pass": false, "reason": "blocked or outside at 3"}
+{"board_seed": 1004, "board": [".....", ".#..#", ".....", "...##", "#...."], "rollout_seed": 1004005, "path": "DDDRRDRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1004, "board": [".....", ".#..#", ".....", "...##", "#...."], "rollout_seed": 1004006, "path": "DDDL", "pass": false, "reason": "blocked or outside at 4"}
+{"board_seed": 1004, "board": [".....", ".#..#", ".....", "...##", "#...."], "rollout_seed": 1004007, "path": "DDDRRDUURRU", "pass": false, "reason": "blocked or outside at 11"}
+{"board_seed": 1005, "board": [".....", ".....", ".....", ".#..#", "#.#.."], "rollout_seed": 1005000, "path": "DDDUDD", "pass": false, "reason": "blocked or outside at 6"}
+{"board_seed": 1005, "board": [".....", ".....", ".....", ".#..#", "#.#.."], "rollout_seed": 1005001, "path": "DDRRRDDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1005, "board": [".....", ".....", ".....", ".#..#", "#.#.."], "rollout_seed": 1005002, "path": "DDDL", "pass": false, "reason": "blocked or outside at 4"}
+{"board_seed": 1005, "board": [".....", ".....", ".....", ".#..#", "#.#.."], "rollout_seed": 1005003, "path": "DDRRDRDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1005, "board": [".....", ".....", ".....", ".#..#", "#.#.."], "rollout_seed": 1005004, "path": "DL", "pass": false, "reason": "blocked or outside at 2"}
+{"board_seed": 1005, "board": [".....", ".....", ".....", ".#..#", "#.#.."], "rollout_seed": 1005005, "path": "DRDRRDDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1005, "board": [".....", ".....", ".....", ".#..#", "#.#.."], "rollout_seed": 1005006, "path": "DDDL", "pass": false, "reason": "blocked or outside at 4"}
+{"board_seed": 1005, "board": [".....", ".....", ".....", ".#..#", "#.#.."], "rollout_seed": 1005007, "path": "DDRRRDDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1006, "board": ["..##.", ".##..", ".##..", ".....", "#...."], "rollout_seed": 1006000, "path": "DDDRU", "pass": false, "reason": "blocked or outside at 5"}
+{"board_seed": 1006, "board": ["..##.", ".##..", ".##..", ".....", "#...."], "rollout_seed": 1006001, "path": "RD", "pass": false, "reason": "blocked or outside at 2"}
+{"board_seed": 1006, "board": ["..##.", ".##..", ".##..", ".....", "#...."], "rollout_seed": 1006002, "path": "RD", "pass": false, "reason": "blocked or outside at 2"}
+{"board_seed": 1006, "board": ["..##.", ".##..", ".##..", ".....", "#...."], "rollout_seed": 1006003, "path": "DDDRDL", "pass": false, "reason": "blocked or outside at 6"}
+{"board_seed": 1006, "board": ["..##.", ".##..", ".##..", ".....", "#...."], "rollout_seed": 1006004, "path": "DDDRDRRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1006, "board": ["..##.", ".##..", ".##..", ".....", "#...."], "rollout_seed": 1006005, "path": "DDDRDRRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1006, "board": ["..##.", ".##..", ".##..", ".....", "#...."], "rollout_seed": 1006006, "path": "DDDRDURRDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1006, "board": ["..##.", ".##..", ".##..", ".....", "#...."], "rollout_seed": 1006007, "path": "DDDRLUDRRDRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1007, "board": [".....", "..#..", "....#", ".#..#", "....."], "rollout_seed": 1007000, "path": "DDRRRLDDRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1007, "board": [".....", "..#..", "....#", ".#..#", "....."], "rollout_seed": 1007001, "path": "DRDLDDRRRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1007, "board": [".....", "..#..", "....#", ".#..#", "....."], "rollout_seed": 1007002, "path": "DDDDRRRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1007, "board": [".....", "..#..", "....#", ".#..#", "....."], "rollout_seed": 1007003, "path": "DDDDRRRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1007, "board": [".....", "..#..", "....#", ".#..#", "....."], "rollout_seed": 1007004, "path": "DRDRRDDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1007, "board": [".....", "..#..", "....#", ".#..#", "....."], "rollout_seed": 1007005, "path": "DDDDRRRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1007, "board": [".....", "..#..", "....#", ".#..#", "....."], "rollout_seed": 1007006, "path": "DDRRDDLRRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1007, "board": [".....", "..#..", "....#", ".#..#", "....."], "rollout_seed": 1007007, "path": "DDRRRDLRDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1008, "board": [".####", ".....", ".....", ".....", "###.."], "rollout_seed": 1008000, "path": "R", "pass": false, "reason": "blocked or outside at 1"}
+{"board_seed": 1008, "board": [".####", ".....", ".....", ".....", "###.."], "rollout_seed": 1008001, "path": "DRDLRRLDD", "pass": false, "reason": "blocked or outside at 9"}
+{"board_seed": 1008, "board": [".####", ".....", ".....", ".....", "###.."], "rollout_seed": 1008002, "path": "DDDRRRDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1008, "board": [".####", ".....", ".....", ".....", "###.."], "rollout_seed": 1008003, "path": "DDRDRRLRDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1008, "board": [".####", ".....", ".....", ".....", "###.."], "rollout_seed": 1008004, "path": "DDDRRRDL", "pass": false, "reason": "blocked or outside at 8"}
+{"board_seed": 1008, "board": [".####", ".....", ".....", ".....", "###.."], "rollout_seed": 1008005, "path": "DRU", "pass": false, "reason": "blocked or outside at 3"}
+{"board_seed": 1008, "board": [".####", ".....", ".....", ".....", "###.."], "rollout_seed": 1008006, "path": "DRRRDDDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1008, "board": [".####", ".....", ".....", ".....", "###.."], "rollout_seed": 1008007, "path": "DDDRRRDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1009, "board": [".#.#.", ".....", "###..", "#....", "#..#."], "rollout_seed": 1009000, "path": "DRRRLD", "pass": false, "reason": "blocked or outside at 6"}
+{"board_seed": 1009, "board": [".#.#.", ".....", "###..", "#....", "#..#."], "rollout_seed": 1009001, "path": "DRD", "pass": false, "reason": "blocked or outside at 3"}
+{"board_seed": 1009, "board": [".#.#.", ".....", "###..", "#....", "#..#."], "rollout_seed": 1009002, "path": "DRRRDDRD", "pass": true, "reason": "delivered"}
+{"board_seed": 1009, "board": [".#.#.", ".....", "###..", "#....", "#..#."], "rollout_seed": 1009003, "path": "DRU", "pass": false, "reason": "blocked or outside at 3"}
+{"board_seed": 1009, "board": [".#.#.", ".....", "###..", "#....", "#..#."], "rollout_seed": 1009004, "path": "DRLRRRDDRD", "pass": true, "reason": "delivered"}
+{"board_seed": 1009, "board": [".#.#.", ".....", "###..", "#....", "#..#."], "rollout_seed": 1009005, "path": "R", "pass": false, "reason": "blocked or outside at 1"}
+{"board_seed": 1009, "board": [".#.#.", ".....", "###..", "#....", "#..#."], "rollout_seed": 1009006, "path": "DRD", "pass": false, "reason": "blocked or outside at 3"}
+{"board_seed": 1009, "board": [".#.#.", ".....", "###..", "#....", "#..#."], "rollout_seed": 1009007, "path": "DRD", "pass": false, "reason": "blocked or outside at 3"}
+{"board_seed": 1010, "board": ["...##", ".#..#", ".....", "#...#", "....."], "rollout_seed": 1010000, "path": "DDRU", "pass": false, "reason": "blocked or outside at 4"}
+{"board_seed": 1010, "board": ["...##", ".#..#", ".....", "#...#", "....."], "rollout_seed": 1010001, "path": "DDRRRDDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1010, "board": ["...##", ".#..#", ".....", "#...#", "....."], "rollout_seed": 1010002, "path": "DDRRDLRDRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1010, "board": ["...##", ".#..#", ".....", "#...#", "....."], "rollout_seed": 1010003, "path": "DDRDRURDDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1010, "board": ["...##", ".#..#", ".....", "#...#", "....."], "rollout_seed": 1010004, "path": "DDRDRDRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1010, "board": ["...##", ".#..#", ".....", "#...#", "....."], "rollout_seed": 1010005, "path": "DDRDDRRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1010, "board": ["...##", ".#..#", ".....", "#...#", "....."], "rollout_seed": 1010006, "path": "RRDDDDRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1010, "board": ["...##", ".#..#", ".....", "#...#", "....."], "rollout_seed": 1010007, "path": "DDRDRDRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1011, "board": ["..##.", "...#.", "....#", "#...#", "....."], "rollout_seed": 1011000, "path": "DDRDRRDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1011, "board": ["..##.", "...#.", "....#", "#...#", "....."], "rollout_seed": 1011001, "path": "RDDDRDRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1011, "board": ["..##.", "...#.", "....#", "#...#", "....."], "rollout_seed": 1011002, "path": "DDRDDRRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1011, "board": ["..##.", "...#.", "....#", "#...#", "....."], "rollout_seed": 1011003, "path": "DRRLRDRU", "pass": false, "reason": "blocked or outside at 8"}
+{"board_seed": 1011, "board": ["..##.", "...#.", "....#", "#...#", "....."], "rollout_seed": 1011004, "path": "DDD", "pass": false, "reason": "blocked or outside at 3"}
+{"board_seed": 1011, "board": ["..##.", "...#.", "....#", "#...#", "....."], "rollout_seed": 1011005, "path": "DDRDRRDR", "pass": true, "reason": "delivered"}
+{"board_seed": 1011, "board": ["..##.", "...#.", "....#", "#...#", "....."], "rollout_seed": 1011006, "path": "DDRDRDRR", "pass": true, "reason": "delivered"}
+{"board_seed": 1011, "board": ["..##.", "...#.", "....#", "#...#", "....."], "rollout_seed": 1011007, "path": "DDRDL", "pass": false, "reason": "blocked or outside at 5"}
